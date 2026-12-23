@@ -1,9 +1,7 @@
 ### hey, i'm reza 👋
 
-crypto degen, builder, bug hunter. i like building things, hunting bugs in other people's code, and figuring out where the next big wave is before it hits.
-
-into ai agents, privacy tech and anything that smells like the future. i don't do small dreams — the plan is a big life, serious money, and a wallet full of bitcoin 🫰🏽
-
-currently somewhere between an airdrop and a pull request. building my way up, one weird idea at a time 🔥
+just a guy who loves crypto, quietly building his way up.
+small steps, big dreams.
+wallet full of bitcoin one day 🫰🏽
 
 find me on x: [@StainHorn](https://x.com/StainHorn)
