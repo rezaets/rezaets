@@ -1,13 +1,9 @@
 ### hey, i'm reza 👋
 
-builder, mostly around ai agents, DIDs and privacy stuff like zkTLS. i like small tools that actually solve a problem, and i read a lot of other people's code — sometimes i find bugs in it and send fixes back.
+21, law student by day, crypto degen by night. i like building things, hunting bugs in other people's code, and figuring out where the next big wave is before it hits.
 
-things i've made:
+into ai agents, privacy tech and anything that smells like the future. i don't do small dreams — the plan is a big life, serious money, and a wallet full of bitcoin 🫰🏽
 
-- **[dropdesk](https://github.com/rezaets/dropdesk)** — a local-first airdrop tracker, no account, data stays in your browser
-- **[signguard](https://github.com/rezaets/signguard)** — understand what you're about to sign before you sign it
-- a technocore agent/resource hub that i run on my own vps
-
-mostly python and typescript, linux, git.
+currently somewhere between an exam, an airdrop and a pull request. building my way up, one weird idea at a time 🔥
 
 find me on x: [@StainHorn](https://x.com/StainHorn)
